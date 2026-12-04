@@ -40,7 +40,7 @@ Total de falhas: 11
 - Threshold (`MAX_FAILS`) is fixed at compile time
 
 ## What I learned
-<2 ou 3 frases suas: buffer overflow e fgets, vetor dinâmico, free, etc.>
+Nesse projeto pequeno eu aprendi: buffer overflow e fgets, vetor dinâmico, free, etc.
 
 ## Next steps
 - Receive the threshold as a command-line argument
